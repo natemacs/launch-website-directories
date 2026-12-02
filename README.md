@@ -103,5 +103,6 @@
 101. [SaaSCity](https://saascity.io/)
 102. [PublishYourSaaS](https://publishyoursaas.com/)
 103. [MamaeVireiDev](https://mamaevireidev.com.br/)
+104. [BotsTest](https://botstest.com/) for robotics and embodied AI resources ([submit](https://botstest.com/submit/))
 
 
