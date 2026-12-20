@@ -105,5 +105,6 @@
 103. [MamaeVireiDev](https://mamaevireidev.com.br/)
 104. [BotsTest](https://botstest.com/) for robotics and embodied AI resources ([submit](https://botstest.com/submit/))
 105. [CodeTrendy](https://codetrendy.com/)
+106. [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) for indie-built AI startups ([submit](https://github.com/nowork-studio/awesome-ai-startups/blob/main/CONTRIBUTING.md))
 
 
