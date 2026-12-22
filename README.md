@@ -105,5 +105,6 @@
 103. [MamaeVireiDev](https://mamaevireidev.com.br/)
 104. [BotsTest](https://botstest.com/) for robotics and embodied AI resources ([submit](https://botstest.com/submit/))
 105. [CodeTrendy](https://codetrendy.com/)
+106. [Tool Index](https://toolindex.net/) for AI tools and software ([submit](https://toolindex.net/submit))
 
 
