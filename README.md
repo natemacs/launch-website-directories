@@ -105,5 +105,6 @@
 103. [MamaeVireiDev](https://mamaevireidev.com.br/)
 104. [BotsTest](https://botstest.com/) for robotics and embodied AI resources ([submit](https://botstest.com/submit/))
 105. [CodeTrendy](https://codetrendy.com/)
+106. [StartupPerks](https://startupperks.co/list-your-program) for products with an offer for startups (credits, a discount or a free plan)
 
 
