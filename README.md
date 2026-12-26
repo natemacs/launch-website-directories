@@ -105,5 +105,6 @@
 103. [MamaeVireiDev](https://mamaevireidev.com.br/)
 104. [BotsTest](https://botstest.com/) for robotics and embodied AI resources ([submit](https://botstest.com/submit/))
 105. [CodeTrendy](https://codetrendy.com/)
+106. [MCPMails Open Directory](https://mcpmails.com/directory) for MCP servers, Agent Skills, plugins, and HTTP x402 APIs ([submit](https://mcpmails.com/directory/submit))
 
 
