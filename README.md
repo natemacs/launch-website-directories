@@ -105,5 +105,4 @@
 103. [MamaeVireiDev](https://mamaevireidev.com.br/)
 104. [BotsTest](https://botstest.com/) for robotics and embodied AI resources ([submit](https://botstest.com/submit/))
 105. [CodeTrendy](https://codetrendy.com/)
-
-
+106. [RankInPublic](https://rankinpublic.xyz/agents) - DR 55 SaaS directory & weekly launchpad with keyless Agent API (`/api/agent/submit`, `/llms.txt`)
