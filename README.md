@@ -105,5 +105,6 @@
 103. [MamaeVireiDev](https://mamaevireidev.com.br/)
 104. [BotsTest](https://botstest.com/) for robotics and embodied AI resources ([submit](https://botstest.com/submit/))
 105. [CodeTrendy](https://codetrendy.com/)
+106. [Banana.dog](https://banana.dog/) for weird and wonderful web tools with a free version ([submit](https://banana.dog/submit.html))
 
 
