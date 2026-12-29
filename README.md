@@ -105,5 +105,8 @@
 103. [MamaeVireiDev](https://mamaevireidev.com.br/)
 104. [BotsTest](https://botstest.com/) for robotics and embodied AI resources ([submit](https://botstest.com/submit/))
 105. [CodeTrendy](https://codetrendy.com/)
+106. [Agent Index](https://aiagentindex.com/) for AI agents, agent tools and MCP servers ([submit](https://aiagentindex.com/get-listed/))
+107. [itjustclicked](https://itjustclicked.com/) for software, AI tools and agencies ([submit](https://itjustclicked.com/get-listed))
+108. [Lister](https://www.lister.ai/) for AI tools, SaaS and agencies ([submit](https://www.lister.ai/companies))
 
 
